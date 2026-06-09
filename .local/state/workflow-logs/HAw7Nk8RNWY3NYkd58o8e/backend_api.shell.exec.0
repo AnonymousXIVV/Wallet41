@@ -1,0 +1,54 @@
+Applied migrations: (none)
+Current schema version: 41
+Discovered files:
+  - 0001_init.sql
+  - 0002_token_version.sql
+  - 0003_notifications.sql
+  - 0004_team_max_size.sql
+  - 0005_leads.sql
+  - 0006_features.sql
+  - 0007_phase_three.sql
+  - 0008_unify_people.sql
+  - 0009_trades_enabled.sql
+  - 0010_card_limits.sql
+  - 0011_card_details.sql
+  - 0012_crypto_addresses.sql
+  - 0013_cards_enabled.sql
+  - 0014_platform_settings.sql
+  - 0015_settings_history.sql
+  - 0016_user_preferences.sql
+  - 0017_user_avatar.sql
+  - 0018_password_changed_at.sql
+  - 0019_staff_plain_password.sql
+  - 0020_sent_notifications_log.sql
+  - 0021_notifications_log_id.sql
+  - 0022_transaction_fee.sql
+  - 0023_appointments.sql
+  - 0024_deposit_requests.sql
+  - 0025_org_soft_delete.sql
+  - 0026_signup_requests.sql
+  - 0027_crypto_address_network.sql
+  - 0028_transaction_visibility.sql
+  - 0029_sessions.sql
+  - 0030_sessions_v2.sql
+  - 0031_fix_one_shot_tokens_fk.sql
+  - 0032_signup_code_expires_at.sql
+  - 0033_signup_request_password_plain.sql
+  - 0034_kyc_profile.sql
+  - 0035_notification_kinds_extended.sql
+  - 0036_chat_presence.sql
+  - 0037_performance.sql
+  - 0038_fix_admin_fk_constraints.sql
+  - 0039_staff_permissions.sql
+  - 0040_staff_delegation_permissions.sql
+  - 0041_extended_permissions.sql
+[Mon Jun  8 22:28:01 2026] PHP 8.2.23 Development Server (http://0.0.0.0:8000) started
+[Mon Jun  8 22:28:03 2026] 127.0.0.1:43302 Accepted
+[Mon Jun  8 22:28:03 2026] 127.0.0.1:43302 [404]: GET /
+[Mon Jun  8 22:28:03 2026] 127.0.0.1:43302 Closing
+[Mon Jun  8 22:28:03 2026] 127.0.0.1:43316 Accepted
+[Mon Jun  8 22:28:03 2026] 127.0.0.1:43316 [404]: GET /favicon.ico - No such file or directory
+[Mon Jun  8 22:28:03 2026] 127.0.0.1:43316 Closing
+[Mon Jun  8 22:34:21 2026] 127.0.0.1:47504 Accepted
+[Mon Jun  8 22:34:21 2026] 127.0.0.1:47504 [200]: GET /api/health
+[Mon Jun  8 22:34:21 2026] 127.0.0.1:47504 Closing

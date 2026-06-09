@@ -1,0 +1,24 @@
+Card upgrade — POST /api/admin/users/{id}/cards/upgrade (§9.2) — delete-then-insert in one transaction to change tier.
+Card revoke — admin can issue, but there's no admin endpoint to permanently kill a card.
+Admin transactions view — no GET /api/admin/users/{id}/transactions to inspect a single client's ledger from the CRM (today you'd scrape it indirectly through the audit log).
+Admin card freeze/block — only the client can freeze their own card today; SA/OM should be able to do it for fraud response.
+Card PIN management — cards.pin_hash exists, but there's no endpoint to verify it (e.g. before withdraw) or for the client to change it.
+B. Standard auth flows still missing
+Forgot/reset password — no request-reset / reset endpoints. A client who loses their password is stuck.
+Email verification on register — accounts are usable instantly with any email; no confirm-link flow.
+Admin-initiated password reset for a client (helping someone locked out).
+C. Bridging gaps between the two domains
+Lead → client conversion — leads (CRM prospects) and users (real wallet holders) are separate tables with no link. There's no endpoint to "convert this approved lead into a real users row" with a one-time activation link.
+Admin notifications surface — clients get a notifications feed, but admins discover pending work only by polling queues. No /api/admin/notifications for "new withdrawal from your office", "new card application", etc.
+D. Phase-5 hardening (called out in ARCHITECTURE.md §11)
+httpOnly cookie storage for JWTs — currently localStorage in both UIs.
+CSRF tokens — required once cookies are in play.
+Rate limiting — Middleware/RateLimit.php is named in the architecture but not implemented; should at minimum guard /login, /register, /kyc, /password, /withdrawals.
+Audit log off-DB snapshot — daily cron exporting audit_log to a file/syslog so it survives DB compromise.
+Argon2id — architecture notes "Argon2id where available"; today we're on bcrypt cost-12 across the board.
+E. Smaller polish items
+Withdrawal limits per tier — withdrawals just need balance; no daily/monthly caps or KYC-tier-based limits.
+2FA / PIN gate on withdrawals — high-value action with no second factor.
+Soft-delete for users — leads have a recycle bin; real users don't (you can only Suspend/Block).
+Pagination on a few "list everything" endpoints — messages_list and notifications_list cap at a fixed N rather than offering offset/before cursors uniformly.
+

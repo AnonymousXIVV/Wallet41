@@ -1,0 +1,26 @@
+Something went wrong
+TypeError: Cannot read properties of null (reading 'toFixed')
+
+
+    at CryptoTable (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/src_user_Dashboard_js.chunk.js:11882:3)
+    at div (<anonymous>)
+    at div (<anonymous>)
+    at div (<anonymous>)
+    at DashboardPage (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/src_user_Dashboard_js.chunk.js:14600:56)
+    at RenderedRoute (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:33364:3)
+    at Routes (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:34135:3)
+    at main (<anonymous>)
+    at div (<anonymous>)
+    at div (<anonymous>)
+    at Dashboard (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/src_user_Dashboard_js.chunk.js:63:56)
+    at RenderedRoute (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:33364:3)
+    at Routes (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:34135:3)
+    at Suspense (<anonymous>)
+    at div (<anonymous>)
+    at MainApp (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:140:81)
+    at DataProvider (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:2164:3)
+    at ErrorBoundary (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:41:5)
+    at Router (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:34078:13)
+    at BrowserRouter (https://2a879644-cf7d-49c0-a53f-01db616d0275-00-2z6nk1x6w6qro.janeway.replit.dev/static/js/bundle.js:37260:3)
+    at App (<anonymous>)
+Refresh the page or check the browser console for details.

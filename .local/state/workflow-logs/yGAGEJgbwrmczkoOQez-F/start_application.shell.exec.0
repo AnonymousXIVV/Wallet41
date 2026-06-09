@@ -1,0 +1,775 @@
+Attempting to bind to HOST environment variable: 0.0.0.0
+If this was unintentional, check that you haven't mistakenly set it in your shell.
+Learn more here: https://cra.link/advanced-config
+
+[HPM] Proxy created: /  -> http://127.0.0.1:8000
+(node:955) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:955) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[2J[3J[HStarting the development server...
+
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+[1m[31mERROR[39m[22m in [1m./src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+    at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+    at FlowParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+    at FlowParserMixin.semicolon (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6895:10)
+    at FlowParserMixin.parseReturnStatement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13143:12)
+    at FlowParserMixin.parseStatementContent (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12798:21)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2918:24)
+    at FlowParserMixin.parseStatementListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12747:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13316:61)
+    at FlowParserMixin.parseBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13309:10)
+    at FlowParserMixin.parseBlock (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13297:10)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12100:24)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:63
+    at FlowParserMixin.forwardNoArrowParamsConversionAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3068:16)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:12)
+    at FlowParserMixin.parseArrowExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12075:10)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11687:12)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3591:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11331:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12493:17)
+    at FlowParserMixin.parseExprListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12175:18)
+    at FlowParserMixin.parseCallExpressionArguments (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11252:22)
+    at FlowParserMixin.parseCoverCallAndAsyncArrowHead (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11186:29)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11120:19)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3650:18)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11094:19)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3616:18)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11085:17)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10784:23)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10780:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+[1m[31mERROR[39m[22m in [1m./src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+    at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+    at FlowParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+    at FlowParserMixin.semicolon (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6895:10)
+    at FlowParserMixin.parseReturnStatement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13143:12)
+    at FlowParserMixin.parseStatementContent (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12798:21)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2918:24)
+    at FlowParserMixin.parseStatementListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12747:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13316:61)
+    at FlowParserMixin.parseBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13309:10)
+    at FlowParserMixin.parseBlock (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13297:10)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12100:24)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:63
+    at FlowParserMixin.forwardNoArrowParamsConversionAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3068:16)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:12)
+    at FlowParserMixin.parseArrowExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12075:10)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11687:12)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3591:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11331:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12493:17)
+    at FlowParserMixin.parseExprListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12175:18)
+    at FlowParserMixin.parseCallExpressionArguments (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11252:22)
+    at FlowParserMixin.parseCoverCallAndAsyncArrowHead (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11186:29)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11120:19)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3650:18)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11094:19)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3616:18)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11085:17)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10784:23)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10780:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+[1m[31mERROR[39m[22m in [1m./src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+    at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+    at FlowParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+    at FlowParserMixin.semicolon (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6895:10)
+    at FlowParserMixin.parseReturnStatement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13143:12)
+    at FlowParserMixin.parseStatementContent (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12798:21)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2918:24)
+    at FlowParserMixin.parseStatementListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12747:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13316:61)
+    at FlowParserMixin.parseBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13309:10)
+    at FlowParserMixin.parseBlock (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13297:10)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12100:24)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:63
+    at FlowParserMixin.forwardNoArrowParamsConversionAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3068:16)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:12)
+    at FlowParserMixin.parseArrowExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12075:10)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11687:12)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3591:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11331:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12493:17)
+    at FlowParserMixin.parseExprListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12175:18)
+    at FlowParserMixin.parseCallExpressionArguments (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11252:22)
+    at FlowParserMixin.parseCoverCallAndAsyncArrowHead (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11186:29)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11120:19)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3650:18)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11094:19)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3616:18)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11085:17)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10784:23)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10780:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+[1m[31mERROR[39m[22m in [1m./src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+    at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+    at FlowParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+    at FlowParserMixin.semicolon (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6895:10)
+    at FlowParserMixin.parseReturnStatement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13143:12)
+    at FlowParserMixin.parseStatementContent (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12798:21)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2918:24)
+    at FlowParserMixin.parseStatementListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12747:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13316:61)
+    at FlowParserMixin.parseBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13309:10)
+    at FlowParserMixin.parseBlock (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13297:10)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12100:24)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:63
+    at FlowParserMixin.forwardNoArrowParamsConversionAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3068:16)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:12)
+    at FlowParserMixin.parseArrowExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12075:10)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11687:12)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3591:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11331:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12493:17)
+    at FlowParserMixin.parseExprListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12175:18)
+    at FlowParserMixin.parseCallExpressionArguments (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11252:22)
+    at FlowParserMixin.parseCoverCallAndAsyncArrowHead (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11186:29)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11120:19)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3650:18)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11094:19)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3616:18)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11085:17)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10784:23)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10780:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HFailed to compile.
+
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+[1m[31mERROR[39m[22m in [1m./src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx[39m[22m
+Module build failed (from ./node_modules/babel-loader/lib/index.js):
+SyntaxError: /home/runner/workspace/src/admin-app/components/WithdrawalQueue/WithdrawalQueue.jsx: Missing semicolon. (677:15)
+
+[0m [90m 675 |[39m                   [33m<[39m[33m/[39m[33mtd[39m[33m>[39m
+ [90m 676 |[39m                 [33m<[39m[33m/[39m[33mtr[39m[33m>[39m
+[31m[1m>[22m[39m[90m 677 |[39m               ))}
+ [90m     |[39m                [31m[1m^[22m[39m
+ [90m 678 |[39m             [33m<[39m[33m/[39m[33mtbody[39m[33m>[39m
+ [90m 679 |[39m           [33m<[39m[33m/[39m[33mtable[39m[33m>[39m
+ [90m 680 |[39m         )}[0m
+    at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+    at FlowParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+    at FlowParserMixin.semicolon (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6895:10)
+    at FlowParserMixin.parseReturnStatement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13143:12)
+    at FlowParserMixin.parseStatementContent (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12798:21)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12767:17)
+    at FlowParserMixin.parseStatementLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2918:24)
+    at FlowParserMixin.parseStatementListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12747:17)
+    at FlowParserMixin.parseBlockOrModuleBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13316:61)
+    at FlowParserMixin.parseBlockBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13309:10)
+    at FlowParserMixin.parseBlock (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:13297:10)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12100:24)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:63
+    at FlowParserMixin.forwardNoArrowParamsConversionAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3068:16)
+    at FlowParserMixin.parseFunctionBody (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:2892:12)
+    at FlowParserMixin.parseArrowExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12075:10)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11687:12)
+    at FlowParserMixin.parseParenAndDistinguishExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3591:18)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11331:23)
+    at FlowParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11081:23)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+    at FlowParserMixin.parseMaybeAssignAllowIn (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10800:17)
+    at FlowParserMixin.parseMaybeAssignAllowInOrVoidPattern (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12493:17)
+    at FlowParserMixin.parseExprListItem (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12175:18)
+    at FlowParserMixin.parseCallExpressionArguments (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11252:22)
+    at FlowParserMixin.parseCoverCallAndAsyncArrowHead (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11186:29)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11120:19)
+    at FlowParserMixin.parseSubscript (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3650:18)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11094:19)
+    at FlowParserMixin.parseSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3616:18)
+    at FlowParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11085:17)
+    at FlowParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11066:21)
+    at FlowParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11046:23)
+    at FlowParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10899:61)
+    at FlowParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10904:23)
+    at FlowParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10881:23)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10831:21)
+    at FlowParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:3549:18)
+    at FlowParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10784:23)
+    at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10780:39
+    at FlowParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12426:12)
+
+webpack compiled with [1m[31m1 error[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m
+[2J[3J[HCompiling...
+[2J[3J[HCompiled successfully!
+
+You can now view chain-iq-frontend in the browser.
+
+  Local:            http://localhost:5000
+  On Your Network:  http://172.24.0.2:5000
+
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+
+webpack compiled [1m[32msuccessfully[39m[22m

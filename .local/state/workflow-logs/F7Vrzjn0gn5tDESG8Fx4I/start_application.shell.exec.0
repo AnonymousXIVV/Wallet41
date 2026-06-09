@@ -1,0 +1,248 @@
+Dev server listening on port 5000
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/App.js
+  [1mLine 74:6:[22m  React Hook useEffect has a missing dependency: 'location.search'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin-app/App.jsx
+  [1mLine 353:6:[22m  React Hook useEffect has a missing dependency: 'loadBackendAdminData'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin-app/components/Balances/Balances.jsx
+  [1mLine 54:9:[22m  The 'selectedCardLeadCards' conditional could make the dependencies of useEffect Hook (at line 109) change on every render. To fix this, wrap the initialization of 'selectedCardLeadCards' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin-app/components/CryptoAddresses/CryptoAddresses.jsx
+  [1mLine 740:6:[22m  React Hook useCallback has a missing dependency: 'showNotification'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 769:6:[22m  React Hook useEffect has a missing dependency: 'searchUsers'. Either include it or remove the dependency array         [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin-app/components/HealthIndicator/HealthIndicator.jsx
+  [1mLine 24:6:[22m  React Hook useEffect has a missing dependency: 'fetchStatus'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin-app/components/Sessions/Sessions.jsx
+  [1mLine 463:85:[22m  React Hook useEffect has missing dependencies: 'loadSessions' and 'tab'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 464:64:[22m  React Hook useEffect has missing dependencies: 'loadVisitors' and 'tab'. Either include them or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 465:62:[22m  React Hook useEffect has missing dependencies: 'loadHistory' and 'tab'. Either include them or remove the dependency array   [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin-app/components/Settings/Settings.jsx
+  [1mLine 2526:10:[22m  'isDirty' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/components/Transactions/Transactions.jsx
+  [1mLine 416:9:[22m  'getOrderedIds' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/components/UserChrome.jsx
+  [1mLine 237:9:[22m  'navigate' is assigned a value but never used                                                                                                                                                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 436:6:[22m  React Hook useEffect has missing dependencies: 'user.email' and 'user.name'. Either include them or remove the dependency array. If 'setEditName' needs the current value of 'user.name', you can also switch to useReducer instead of useState and read 'user.name' in the reducer  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/admin-app/data/data.js
+  [1mLine 1:16:[22m  'uuidv4' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 834:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 915:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 9:21:[22m     'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 475:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 475:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/SuperAdminPanel.jsx
+  [1mLine 32:3:[22m      'faBell' is defined but never used                         [33m[4mno-unused-vars[24m[39m
+  [1mLine 32:41:[22m     'faIdCard' is defined but never used                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 32:85:[22m     'faUserPlus' is defined but never used                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 33:3:[22m      'faArrowDown' is defined but never used                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 33:16:[22m     'faArrowUp' is defined but never used                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 42:3:[22m      'blockStaffApi' is defined but never used                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 2588:9:[22m    'color' is assigned a value but never used                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 2674:181:[22m  Duplicate key 'border'                                     [33m[4mno-dupe-keys[24m[39m
+  [1mLine 3282:9:[22m    'openPermissionsModal' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 3829:9:[22m    'scrollTabs' is assigned a value but never used            [33m[4mno-unused-vars[24m[39m
+  [1mLine 4129:9:[22m    'staffRoleLabel' is assigned a value but never used        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4130:9:[22m    'staffRoleBadgeStyle' is assigned a value but never used   [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 3:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 3:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 142:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 151:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 159:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 191:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 192:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 193:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 205:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 205:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 209:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 210:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 213:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 218:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 218:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 222:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 222:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 232:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 329:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 383:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 512:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 525:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 530:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 534:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 543:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 544:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 557:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 565:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 571:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 579:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 611:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 622:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 631:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 636:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 641:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 646:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 732:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/shared.jsx
+  [1mLine 536:9:[22m   Imported JSX component _EyeIcon must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                    [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 548:9:[22m   Imported JSX component _PwField must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                    [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 560:9:[22m   Imported JSX component _PwField must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                    [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 638:17:[22m  Imported JSX component _SectionDivider must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                             [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 640:40:[22m  Imported JSX component _BlockBtn must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                   [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 650:17:[22m  Imported JSX component _PwSection must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                  [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 659:21:[22m  Imported JSX component _CopyBtn must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                    [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 739:17:[22m  Imported JSX component _SectionDivider must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                             [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 741:40:[22m  Imported JSX component _BlockBtn must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                   [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 751:17:[22m  Imported JSX component _PwSection must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                  [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 760:21:[22m  Imported JSX component _CopyBtn must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                    [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 817:29:[22m  Imported JSX component _BlockBtn must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                   [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 825:13:[22m  Imported JSX component _PwSection must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                  [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 834:17:[22m  Imported JSX component _CopyBtn must be in PascalCase or SCREAMING_SNAKE_CASE                                                                                                                                                                                                                    [33m[4mreact/jsx-pascal-case[24m[39m
+  [1mLine 1162:6:[22m  React Hook React.useEffect has a missing dependency: 'lead.kycDocuments'. Either include it or remove the dependency array. If 'setDocuments' needs the current value of 'lead.kycDocuments', you can also switch to useReducer instead of useState and read 'lead.kycDocuments' in the reducer  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/user/Dashboard.js
+  [1mLine 56:8:[22m  React Hook useEffect has a missing dependency: 'searchParams'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/user/Header.js
+  [1mLine 7:32:[22m  'cryptoDataState' is assigned a value but never used       [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:49:[22m  'transactionDataState' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+  [1mLine 7:71:[22m  'cardDataState' is assigned a value but never used         [33m[4mno-unused-vars[24m[39m
+
+src/user/LandingPage.js
+  [1mLine 197:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 198:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 199:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 200:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 222:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 223:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 224:21:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+
+src/user/components/ImpersonationBanner.js
+  [1mLine 1:8:[22m  'React' is defined but never used  [33m[4mno-unused-vars[24m[39m
+
+src/user/components/Modals.js
+  [1mLine 324:86:[22m   The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 324:165:[22m  The href attribute requires a valid value to be accessible. Provide a valid, navigable address as the href value. If you cannot provide a valid href, but still need the element to resemble a link, use a button and change it with appropriate styles. Learn more: https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/HEAD/docs/rules/anchor-is-valid.md  [33m[4mjsx-a11y/anchor-is-valid[24m[39m
+  [1mLine 463:12:[22m   'isDepositing' is assigned a value but never used                                                                                                                                                                                                                                                                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 466:12:[22m   'showAmountInput' is assigned a value but never used                                                                                                                                                                                                                                                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 562:11:[22m   'handleConfirmSetAmount' is assigned a value but never used                                                                                                                                                                                                                                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 580:11:[22m   'handleConfirmDeposit' is assigned a value but never used                                                                                                                                                                                                                                                                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 2095:8:[22m   React Hook React.useEffect has missing dependencies: 'kycCountry' and 'phone'. Either include them or remove the dependency array                                                                                                                                                                                                                                  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/user/components/Tables.js
+  [1mLine 197:11:[22m  The 'favorites' conditional could make the dependencies of useMemo Hook (at line 249) change on every render. To fix this, wrap the initialization of 'favorites' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/user/contexts/DataContext.js
+  [1mLine 115:6:[22m   React Hook useEffect has a missing dependency: 'cryptoDataState'. Either include it or remove the dependency array                [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 151:9:[22m   'platformSettingsState' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 660:6:[22m   React Hook useEffect has a missing dependency: 'currentUser.id'. Either include it or remove the dependency array                 [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 704:6:[22m   React Hook useEffect has a missing dependency: 'currentUser'. Either include it or remove the dependency array                    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 747:6:[22m   React Hook useEffect has a missing dependency: 'currentUser'. Either include it or remove the dependency array                    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 773:6:[22m   React Hook useEffect has a missing dependency: 'currentUser'. Either include it or remove the dependency array                    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 844:6:[22m   React Hook useEffect has a missing dependency: 'currentUser'. Either include it or remove the dependency array                    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 927:6:[22m   React Hook useEffect has a missing dependency: 'cryptoDataState'. Either include it or remove the dependency array                [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 1140:6:[22m  React Hook useEffect has a missing dependency: 'currentUser'. Either include it or remove the dependency array                    [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 1180:6:[22m  React Hook useEffect has a missing dependency: 'currentUser.balances?.cardUsd'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/user/pages/CryptoAssets.js
+  [1mLine 8:65:[22m  'userSettingsState' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/user/pages/Support.js
+  [1mLine 52:9:[22m  'supportLabel' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+src/user/pages/Trades.js
+  [1mLine 116:9:[22m  The 'balances' logical expression could make the dependencies of useCallback Hook (at line 254) change on every render. To fix this, wrap the initialization of 'balances' in its own useMemo() Hook  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+
+src/user/theme/colorUtils.js
+  [1mLine 10:7:[22m  'DARK_SURFACE_FALLBACK' is assigned a value but never used  [33m[4mno-unused-vars[24m[39m
+
+
+URIError: Failed to decode param '/%PUBLIC_URL%/favicon.ico'
+    at decodeURIComponent (<anonymous>)
+    at decode_param (/home/runner/workspace/node_modules/express/lib/router/layer.js:172:12)
+    at Layer.match (/home/runner/workspace/node_modules/express/lib/router/layer.js:123:27)
+    at matchLayer (/home/runner/workspace/node_modules/express/lib/router/index.js:585:18)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:226:15)
+    at SendStream.error (/home/runner/workspace/node_modules/serve-static/index.js:121:7)
+    at SendStream.emit (node:events:524:28)
+    at SendStream.error (/home/runner/workspace/node_modules/send/index.js:270:17)
+    at SendStream.pipe (/home/runner/workspace/node_modules/send/index.js:515:10)
+    at serveStatic (/home/runner/workspace/node_modules/serve-static/index.js:125:12)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/runner/workspace/node_modules/express/lib/router/index.js:328:13)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at /home/runner/workspace/scripts/dev-server.js:93:3
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/runner/workspace/node_modules/express/lib/router/index.js:328:13)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at goNext (/home/runner/workspace/node_modules/webpack-dev-middleware/dist/middleware.js:74:16)
+    at processRequest (/home/runner/workspace/node_modules/webpack-dev-middleware/dist/middleware.js:97:15)
+    at ready (/home/runner/workspace/node_modules/webpack-dev-middleware/dist/utils/ready.js:17:5)
+    at middleware (/home/runner/workspace/node_modules/webpack-dev-middleware/dist/middleware.js:70:5)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/runner/workspace/node_modules/express/lib/router/index.js:328:13)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at expressInit (/home/runner/workspace/node_modules/express/lib/middleware/init.js:40:5)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/runner/workspace/node_modules/express/lib/router/index.js:328:13)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at query (/home/runner/workspace/node_modules/express/lib/middleware/query.js:45:5)
+    at Layer.handle [as handle_request] (/home/runner/workspace/node_modules/express/lib/router/layer.js:95:5)
+    at trim_prefix (/home/runner/workspace/node_modules/express/lib/router/index.js:328:13)
+    at /home/runner/workspace/node_modules/express/lib/router/index.js:286:9
+    at Function.process_params (/home/runner/workspace/node_modules/express/lib/router/index.js:346:12)
+    at next (/home/runner/workspace/node_modules/express/lib/router/index.js:280:10)
+    at Function.handle (/home/runner/workspace/node_modules/express/lib/router/index.js:175:3)
+    at Function.handle (/home/runner/workspace/node_modules/express/lib/application.js:181:10)
+    at Server.app (/home/runner/workspace/node_modules/express/lib/express.js:39:9)
+    at Server.emit (node:events:524:28)
+    at parserOnIncoming (node:_http_server:1141:12)
+    at HTTPParser.parserOnHeadersComplete (node:_http_common:118:17)

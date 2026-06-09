@@ -1,0 +1,669 @@
+Dev server listening on port 5000
+[2J[3J[H[32mCompiled successfully![39m
+
+You can now view the app in the browser.
+
+  [1mLocal:[22m  http://localhost:5000
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 2:10:[22m     'getCryptoData' is defined but never used                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 476:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 2:10:[22m    'getCryptoData' is defined but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 835:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 916:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 2:10:[22m     'getCryptoData' is defined but never used                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 476:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 476:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 2:10:[22m    'getCryptoData' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 192:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 193:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 206:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 206:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 209:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 210:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 215:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 218:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 218:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 222:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 233:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 330:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 384:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 513:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 526:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 531:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 535:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 544:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 545:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 558:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 566:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 572:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 580:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 623:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 632:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 637:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 642:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 647:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 733:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 2:10:[22m    'getCryptoData' is defined but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 835:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 916:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 101:10:[22m   'omCryptoData' is assigned a value but never used                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 478:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 2:10:[22m    'getCryptoData' is defined but never used                                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 192:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 193:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 206:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 206:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 209:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 210:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 215:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 218:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 218:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 222:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 233:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 330:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 384:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 513:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 526:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 531:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 535:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 544:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 545:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 558:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 566:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 572:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 580:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 612:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 623:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 632:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 637:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 642:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 647:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 733:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 2:10:[22m    'getCryptoData' is defined but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 835:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 916:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 101:10:[22m   'omCryptoData' is assigned a value but never used                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 478:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 167:10:[22m  'tlCryptoData' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 198:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 213:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 224:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 235:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 332:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 386:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 515:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 528:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 533:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 537:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 546:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 547:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 560:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 568:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 574:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 582:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 614:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 625:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 634:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 639:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 644:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 649:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 735:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 2:10:[22m    'getCryptoData' is defined but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 835:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 916:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 101:10:[22m   'omCryptoData' is assigned a value but never used                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 478:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 167:10:[22m  'tlCryptoData' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 198:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 213:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 224:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 235:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 332:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 386:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 515:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 528:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 533:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 537:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 546:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 547:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 560:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 568:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 574:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 582:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 614:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 625:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 634:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 639:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 644:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 649:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 735:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 668:10:[22m  'agentCryptoData' is assigned a value but never used                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 837:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 918:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 101:10:[22m   'omCryptoData' is assigned a value but never used                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 478:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 167:10:[22m  'tlCryptoData' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 198:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 213:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 224:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 235:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 332:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 386:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 515:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 528:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 533:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 537:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 546:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 547:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 560:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 568:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 574:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 582:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 614:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 625:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 634:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 639:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 644:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 649:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 735:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 668:10:[22m  'agentCryptoData' is assigned a value but never used                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 837:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 918:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 478:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 167:10:[22m  'tlCryptoData' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 198:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 213:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 224:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 235:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 332:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 386:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 515:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 528:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 533:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 537:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 546:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 547:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 560:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 568:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 574:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 582:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 614:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 625:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 634:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 639:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 644:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 649:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 735:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 668:10:[22m  'agentCryptoData' is assigned a value but never used                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 837:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 918:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 478:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 198:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 213:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 224:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 235:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 332:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 386:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 515:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 528:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 533:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 537:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 546:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 547:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 560:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 568:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 574:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 582:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 614:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 625:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 634:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 639:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 644:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 649:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 735:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+
+[2J[3J[HCompiling...
+[2J[3J[H[33mCompiled with warnings.[39m
+[33m[39m
+[eslint] 
+src/admin-app/panels/AgentPanel.jsx
+  [1mLine 668:10:[22m  'agentCryptoData' is assigned a value but never used                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 837:6:[22m   React Hook useEffect has a missing dependency: 'lead'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 918:11:[22m  'depositEntry' is assigned a value but never used                                                        [33m[4mno-unused-vars[24m[39m
+
+src/admin-app/panels/OfficeManagerPanel.jsx
+  [1mLine 10:21:[22m    'assignableAgentLabel' is defined but never used                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 478:75:[22m   Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '&&' and '||'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:101:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:139:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:169:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:215:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:253:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:289:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:317:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+  [1mLine 478:356:[22m  Unexpected mix of '||' and '&&'. Use parentheses to clarify the intended order of operations  [33m[4mno-mixed-operators[24m[39m
+
+src/admin-app/panels/TeamLeaderPanel.jsx
+  [1mLine 4:10:[22m    'ROLE' is defined but never used                                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 4:174:[22m   'assignableAgentLabel' is defined but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 143:10:[22m  'agentId' is assigned a value but never used                                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 144:10:[22m  'leadId' is assigned a value but never used                                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 152:24:[22m  'setFilterFunnel' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 153:27:[22m  'setFilterAffiliate' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 154:29:[22m  'setFilterLastComment' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 155:28:[22m  'setFilterRegistered' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 160:20:[22m  'setPageSize' is assigned a value but never used                                                                        [33m[4mno-unused-vars[24m[39m
+  [1mLine 194:28:[22m  'setActivityDateFrom' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 195:26:[22m  'setActivityDateTo' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 196:23:[22m  'setMinComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 197:23:[22m  'setMaxComments' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 198:31:[22m  'setContactStatusFilter' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:10:[22m  'compactTable' is assigned a value but never used                                                                       [33m[4mno-unused-vars[24m[39m
+  [1mLine 199:24:[22m  'setCompactTable' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:10:[22m  'showAgentDetails' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 208:28:[22m  'setShowAgentDetails' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 211:10:[22m  'reassignModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 212:10:[22m  'reassignSelectedLeadIds' is assigned a value but never used                                                            [33m[4mno-unused-vars[24m[39m
+  [1mLine 213:10:[22m  'reassignFromAgent' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 214:10:[22m  'reassignToAgent' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 216:10:[22m  'performanceReviewModal' is assigned a value but never used                                                             [33m[4mno-unused-vars[24m[39m
+  [1mLine 217:10:[22m  'scheduleModal' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:10:[22m  'agentViewMode' is assigned a value but never used                                                                      [33m[4mno-unused-vars[24m[39m
+  [1mLine 219:25:[22m  'setAgentViewMode' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:10:[22m  'showFiltersPanel' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 220:28:[22m  'setShowFiltersPanel' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:10:[22m  'openActionMenu' is assigned a value but never used                                                                     [33m[4mno-unused-vars[24m[39m
+  [1mLine 221:26:[22m  'setOpenActionMenu' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 223:29:[22m  'setGlobalSearchQuery' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 224:10:[22m  'globalSearchResults' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:10:[22m  'showGlobalSearch' is assigned a value but never used                                                                   [33m[4mno-unused-vars[24m[39m
+  [1mLine 225:28:[22m  'setShowGlobalSearch' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 235:5:[22m   React Hook useMemo has a missing dependency: 'currentUser'. Either include it or remove the dependency array            [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 332:6:[22m   React Hook useEffect has a missing dependency: 'performGlobalSearch'. Either include it or remove the dependency array  [33m[4mreact-hooks/exhaustive-deps[24m[39m
+  [1mLine 386:9:[22m   'agentActivityStats' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 515:9:[22m   'handleShuffleLeads' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 528:9:[22m   'handleBulkSetAgentsOnline' is assigned a value but never used                                                          [33m[4mno-unused-vars[24m[39m
+  [1mLine 533:9:[22m   'handleAgentSearch' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 537:9:[22m   'handleAgentSort' is assigned a value but never used                                                                    [33m[4mno-unused-vars[24m[39m
+  [1mLine 546:9:[22m   'handleAgentFilter' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 547:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 560:9:[22m   'handleAgentSelection' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 568:9:[22m   'handleBulkAgentAction' is assigned a value but never used                                                              [33m[4mno-unused-vars[24m[39m
+  [1mLine 574:5:[22m   Expected a default case                                                                                                 [33m[4mdefault-case[24m[39m
+  [1mLine 582:9:[22m   'handleReassignLeads' is assigned a value but never used                                                                [33m[4mno-unused-vars[24m[39m
+  [1mLine 614:9:[22m   'handleSetAgentGoal' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 625:9:[22m   'handleAddAgentNote' is assigned a value but never used                                                                 [33m[4mno-unused-vars[24m[39m
+  [1mLine 634:9:[22m   'handleSendMessage' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 639:9:[22m   'handleScheduleReview' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 644:9:[22m   'handleUpdateSchedule' is assigned a value but never used                                                               [33m[4mno-unused-vars[24m[39m
+  [1mLine 649:9:[22m   'getFilteredAgents' is assigned a value but never used                                                                  [33m[4mno-unused-vars[24m[39m
+  [1mLine 735:9:[22m   'handleSort' is assigned a value but never used                                                                         [33m[4mno-unused-vars[24m[39m
+
+

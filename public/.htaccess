@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  # API requests — adjust path if PHP lives in a subfolder (e.g. /api/public)
+  RewriteRule ^api/(.*)$ api/public/index.php [QSA,L]
+  # React SPA — serve index.html for client routes
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>

@@ -1,0 +1,8 @@
+- [Sessions role string format](sessions-role-format.md) — DB/JWT role is "Super Admin" (title case, space), not "super_admin" (snake_case).
+- [Sessions ltrim JWT bug](sessions-ltrim-bug.md) — never use ltrim to strip "Bearer " prefix; use str_starts_with + substr instead.
+- [Migration version tracking](migration-version-tracking.md) — each SQL migration must end with INSERT INTO schema_migrations; missing it causes re-runs on every restart.
+- [Sessions tracked-ref pattern](sessions-tracked-ref.md) — use a ref alongside tracked state to avoid loadSessions depending on tracked (prevents interval restart every 15s on loadTracked).
+- [API response shapes](api-response-shapes.md) — key response shapes for KYC, deposits, withdrawals, balances, and /client/me.
+- [Client Mgmt context pattern](client-mgmt-context.md) — OM/TL/Agent panels reuse Balances/CardManagement/CryptoAddresses by wrapping them in a DataContext.Provider; DataContext is same ref exported from shared.jsx and re-exported from App.jsx.
+- [Permission toggle state-update fix](perm-toggle-state-fix.md) — OM/TL perm-toggle handlers must call setData after setStaffPermissionsApi succeeds to prevent the toggle snapping back; setData is now threaded from RolePage into both panels.
+- [Dev server proxy setup](dev-server-proxy-setup.md) — http-proxy-middleware must be installed or the dev server silently fails to bind; also npm semver bug workaround for this project.

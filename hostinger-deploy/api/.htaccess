@@ -1,0 +1,14 @@
+# Deny direct access to everything in the api/ folder except index.php
+<FilesMatch "\.php$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Block directory listing
+Options -Indexes
+
+# Only index.php and migrate.php are directly accessible
+<FilesMatch "^(?!index\.php|migrate\.php).*\.php$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
